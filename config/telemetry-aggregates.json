@@ -5,59 +5,61 @@
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "adr": {
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "adversarial-review": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "agent-evaluator": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "agent-orchestration": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "agent-team-selection": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "adversarial-review": {
-      "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
-      "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "agent-evaluator": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "agent-orchestration": {
-      "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
-      "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "agent-team-selection": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "ai-gemini-api": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "android": {
-      "adoption_rate": 1.0,
+      "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "android-adb-test": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "android-arch": {
@@ -65,24 +67,24 @@
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "android-build-fixer-agent": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "android-compose-agent": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "android-compose-ui": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "android-gradle": {
@@ -90,19 +92,19 @@
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "android-kotlin": {
-      "adoption_rate": 1.0,
+      "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "android-kotlin-reviewer-agent": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "android-mvi-scaffold": {
@@ -110,274 +112,282 @@
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "android-run-e2e": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "android-run-tests": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "android-test-patterns": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "anthropic-agent-orchestration-guide": {
       "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "anthropic-multi-agent-research-system-skill": {
+      "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "anthropic-multi-agent-research-system-skill": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "anthropic-multi-agent-reviewer-agent": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "api-docs-generator": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "apply-selections": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "architecture-fitness": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "auto-verify": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "autonomous-contract": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "batch": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "brainstorm": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "branching": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "bug-triage-discipline": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "bug-triage-discipline": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "bun-elysia": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "bun-elysia-test": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "change-risk-scoring": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "changelog-contributing": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "chaos-resilience": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "ci-cd-setup": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "claude-behavior": {
-      "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "claude-guardian": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "code-quality-gate": {
       "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "code-readability": {
+      "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "code-readability": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "code-review-master-agent": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "code-review-workflow": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "code-reviewer-agent": {
-      "adoption_rate": 0.5,
+      "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
+    },
+    "code-reviewer-agent": {
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "compose-ui": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "configuration-ssot": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "context-management": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "context-reducer-agent": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "context-reducer-agent": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "continue": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "continuous-improvement": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "contract-test": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
+    },
+    "contract-test": {
+      "adoption_rate": 0.33,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "contribute-practice": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "coverage-analysis": {
       "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "create-github-issue": {
+      "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "create-github-issue": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "cross-platform-visual": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "cross-project-context-capture": {
+      "adoption_rate": 0.5,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "d3-viz": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "dast-scan": {
@@ -385,245 +395,264 @@
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "db-migrate": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "db-migrate-verify": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "debugger-agent": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "debugging-loop": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "debugging-loop": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "debugging-loop-master-agent": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "decision-authority": {
+      "adoption_rate": 0.5,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "deploy-strategy": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "design-principles": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "design-principles": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "design-ssot": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "development-loop": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "development-loop-master-agent": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "diataxis-docs": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "disaster-recovery": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "doc-staleness": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "doc-structure-enforcer": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "docker-optimize": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "docs-manager-agent": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "documentation-master-agent": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "documentation-workflow": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "dod-verbs": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "drizzle-orm": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "e2e-best-practices": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "e2e-conductor-agent": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "e2e-persistence-verification": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "e2e-readiness-signal": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "e2e-test-writing": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "e2e-visual-run": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "end-session": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "engineering-roles": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "environment-validation": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "error-handling": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "escalation-report": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "executing-plans": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
-    "expo-dev": {
+    "documentation-master-agent": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
-    "failure-triage-agent": {
+    "documentation-workflow": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "dod-verbs": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "drizzle-orm": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
-    "fastapi-api-tester-agent": {
+    "e2e-best-practices": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
+    },
+    "e2e-conductor-agent": {
+      "adoption_rate": 0.5,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "e2e-persistence-verification": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "e2e-readiness-signal": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "e2e-test-writing": {
+      "error_prevention_rate": null,
+      "sample_size": 1,
+      "last_updated": "2026-12-25",
+      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+    },
+    "e2e-visual-run": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "end-session": {
+      "adoption_rate": 0.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "engineering-roles": {
+      "adoption_rate": 0.5,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": 1.0,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "environment-validation": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "error-handling": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "escalation-report": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "executing-plans": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "expo-dev": {
+      "error_prevention_rate": null,
+      "sample_size": 1,
+      "last_updated": "2026-12-25",
+      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+    },
+    "failure-triage-agent": {
+      "adoption_rate": 0.5,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "fastapi-api-tester-agent": {
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "fastapi-backend": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "fastapi-database": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "fastapi-database-admin-agent": {
@@ -631,194 +660,202 @@
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "fastapi-db-migrate": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "fastapi-deploy": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "fastapi-run-backend-tests": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "feature-flag": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "firebase": {
-      "adoption_rate": 1.0,
+      "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "firebase-ai": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "firebase-data-connect": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "firebase-dev": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "firebase-test": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "five-advisors": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "fix-github-issue": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "fix-issue": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "fix-loop": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.33,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "flutter": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "flutter-dart-agent": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "flutter-dev": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "flutter-e2e-test": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "git-collaboration": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "git-manager-agent": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "git-worktrees": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
+    },
+    "git-manager-agent": {
+      "error_prevention_rate": null,
+      "sample_size": 1,
+      "last_updated": "2026-12-25",
+      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+    },
+    "git-worktrees": {
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "github": {
+      "adoption_rate": 0.5,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "github-issue-manager-agent": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "goal-anchored-decisions": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "goal-creator": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "grill-me": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "grill-with-docs": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "handover": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
+    },
+    "goal-anchored-decisions": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "goal-creator": {
+      "error_prevention_rate": null,
+      "sample_size": 1,
+      "last_updated": "2026-12-25",
+      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+    },
+    "grill-me": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "grill-with-docs": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "handover": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "hono-backend": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "hono-conventions": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "html-prototype": {
@@ -826,825 +863,857 @@
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "human-approval-gates": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "iac-deploy": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "implement": {
-      "adoption_rate": 0.5,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "improve-codebase-architecture": {
+      "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "improve-codebase-architecture": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "incident-response": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "independent-test-verification": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "integration-test": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
-      "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "jest-dev": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "k8s-deploy": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
-      "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "learn-n-improve": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
-      "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "learning-self-improvement": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "learning-self-improvement-master-agent": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "learnings-routing": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "loop-engineering": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "mcp-server-builder": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "merge-strategy": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
+    },
+    "integration-test": {
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "jest-dev": {
+      "error_prevention_rate": null,
+      "sample_size": 1,
+      "last_updated": "2026-12-25",
+      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+    },
+    "k8s-deploy": {
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "learn-n-improve": {
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "learning-self-improvement": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "learning-self-improvement-master-agent": {
+      "error_prevention_rate": null,
+      "sample_size": 1,
+      "last_updated": "2026-12-25",
+      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+    },
+    "learnings-routing": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "loop-engineering": {
+      "adoption_rate": 0.5,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": 1.0,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
+    },
+    "mcp-server-builder": {
+      "error_prevention_rate": null,
+      "sample_size": 1,
+      "last_updated": "2026-12-25",
+      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+    },
+    "merge-strategy": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "middleware-test": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "mobile-a11y-test": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "mock-server": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "monitoring-setup": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "monorepo": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "nextjs-dev": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "node-backend-dev": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "notifier-integration": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "nuxt-dev": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "obsidian": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "output-plausibility-verification": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "parallel-worktree-orchestrator-agent": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "pattern-portability": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "pattern-self-containment": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "pattern-structure": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "perf-test": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "pg-query": {
       "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "pipeline-fix-pr": {
+      "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "pipeline-fix-pr": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "pipeline-orchestrator": {
       "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "plan-before-coding": {
+      "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "plan-before-coding": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "plan-executor-agent": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "plan-to-issues": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "planner-researcher-agent": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "playwright": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "pm2-deploy": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "post-fix-pipeline": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "pr-standards": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "prd-parser": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "prisma-conventions": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "prisma-orm": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "project-manager-agent": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "project-scaffold": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "prompt-auto-enhance": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "prompt-auto-enhance-rule": {
-      "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
-      "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": 1.0,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "pytest-dev": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "quality-gate-evaluator-agent": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "react-native-dev": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "react-native-e2e": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "react-nextjs": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "react-test-patterns": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "receive-code-review": {
-      "adoption_rate": 0.5,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "reddit": {
+      "adoption_rate": 0.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "reddit": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "redis-patterns": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "regression-test": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "remotion-video": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "request-code-review": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "research-mode": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "review-gate": {
-      "adoption_rate": 0.5,
+      "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
+    },
+    "review-gate": {
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "rule-curation": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "rule-writing-meta": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "save-session": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "scan-discovery-report": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "schema-designer": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "security-audit": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "security-auditor-agent": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "security-baseline": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "semgrep-rules": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
+    },
+    "semgrep-rules": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "serialize-fixes": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "session-continuity": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "session-continuity-master-agent": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "session-summarizer-agent": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "skill-author-agent": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "skill-authoring-master-agent": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "skill-authoring-workflow": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "skill-evaluator": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "skill-factory": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "skill-master": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "solidity-audit": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "ssot-audit": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "start-session": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "status": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "strategic-architect": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "subagent-driven-dev": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "supervisor-verification": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "supply-chain-audit": {
-      "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
-      "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "synthesize-project": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "systematic-debugging": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
+    },
+    "supply-chain-audit": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "synthesize-project": {
+      "error_prevention_rate": 1.0,
+      "sample_size": 1,
+      "last_updated": "2026-12-25",
+      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+    },
+    "systematic-debugging": {
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "tailwind-dev": {
+      "adoption_rate": 0.5,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "tdd": {
       "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "tdd-failing-test-generator": {
+      "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "tdd-failing-test-generator": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "tdd-rule": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "test-data-management": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "test-failure-analyzer-agent": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "test-failure-analyzer-agent": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "test-generator": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "test-healer-agent": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "test-knowledge": {
-      "adoption_rate": 0.5,
+      "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
+    },
+    "test-knowledge": {
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "test-maintenance": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "test-pipeline": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "test-pipeline-agent": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "test-scout-agent": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "tester-agent": {
-      "adoption_rate": 0.5,
-      "retention_days_p50": 0.0,
-      "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "testing": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
+    },
+    "tester-agent": {
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "testing": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "testing-pipeline-master-agent": {
+      "adoption_rate": 0.5,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "testing-pipeline-workflow": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "to-prd": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "trace-test": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "twitter-x": {
+      "adoption_rate": 0.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "ui-ux-pro-max": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "update-practices": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
-    },
-    "verify-screenshots": {
       "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
+    },
+    "verify-screenshots": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "visual-inspector-agent": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "vitest-dev": {
+      "adoption_rate": 0.5,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "vue": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "vue-dev": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "vue-e2e": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "vue-test": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "web-deploy-readiness": {
+      "adoption_rate": 0.5,
+      "retention_days_p50": 0.0,
       "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     },
     "web-quality": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "web-research-specialist-agent": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "web-scraper": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "websocket-patterns": {
@@ -1652,52 +1721,60 @@
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
     "workflow": {
       "adoption_rate": 1.0,
-      "retention_days_p50": 0.0,
+      "retention_days_p50": 0,
       "error_prevention_rate": null,
-      "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
     },
     "workflow-master-template": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
     },
     "writing-plans": {
-      "adoption_rate": 0.5,
+      "adoption_rate": 0.67,
+      "retention_days_p50": 0,
+      "error_prevention_rate": null,
+      "sample_size": 3,
+      "last_updated": "2026-12-25"
+    },
+    "writing-skills": {
+      "adoption_rate": 1.0,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
-    },
-    "writing-skills": {
-      "error_prevention_rate": null,
-      "sample_size": 1,
-      "last_updated": "2026-09-04",
-      "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+      "last_updated": "2026-12-25"
     },
     "xml-to-compose": {
       "adoption_rate": 0.5,
       "retention_days_p50": 0.0,
       "error_prevention_rate": null,
       "sample_size": 2,
-      "last_updated": "2026-09-04"
+      "last_updated": "2026-12-25"
     },
-    "zoom-out": {
+    "youtube-transcript": {
       "error_prevention_rate": null,
       "sample_size": 1,
-      "last_updated": "2026-09-04",
+      "last_updated": "2026-12-25",
       "adoption_note": "withheld — file-exists adoption at sample_size 1 is a tautology, not a measurement; see scripts/measure_outcomes.py for invocation-based adoption"
+    },
+    "zoom-out": {
+      "adoption_rate": 1.0,
+      "retention_days_p50": 0.0,
+      "error_prevention_rate": null,
+      "sample_size": 2,
+      "last_updated": "2026-12-25"
     }
   },
   "_outcomes": {
     "window_days": 30,
-    "generated": "2026-09-04",
-    "pr_count": 73,
+    "generated": "2026-12-25",
+    "pr_count": 79,
     "metrics": {
       "change_failure_rate": {
         "value": null,
@@ -1712,13 +1789,13 @@
         "note": "no PRs with file data old enough for a full 30-day window"
       },
       "first_pass_rate": {
-        "value": 0.4658,
-        "sample_size": 73,
-        "first_pass": 34
+        "value": 0.481,
+        "sample_size": 79,
+        "first_pass": 38
       },
       "guardrail_catches": {
         "value": 0,
-        "sample_size": 73,
+        "sample_size": 79,
         "unit": "confirmed true positives"
       },
       "invocation_adoption": {
